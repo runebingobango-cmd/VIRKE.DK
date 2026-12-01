@@ -21,3 +21,17 @@
 
 #tilgang { background: var(--analysis); }
 #tilgang .section-heading { border-color: var(--muted); }
+
+@media (width > 950px) {
+  #tilgang > .wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    column-gap: 6vw;
+  }
+  #tilgang > .wrap > * { grid-column: 1 / -1; }
+  #tilgang .section-heading { grid-template-columns: subgrid; }
+  #tilgang .intro-copy {
+    grid-column: 2;
+    margin-left: 0;
+  }
+}
