@@ -1,0 +1,24 @@
+/* VIRKE designtokens, brandguide 2.4 */
+:root {
+  /* Farver – brug kun disse, uden toner eller gennemsigtighed */
+  --virke-skovgroen: #173F35;   /* primær, struktur og stemme */
+  --virke-bordeaux: #681E3D;    /* fremtidsscenarier */
+  --virke-lys-graagroen: #B6C5AD; /* baggrund for analyse, banefigurens skive */
+  --virke-aarhusblaa: #406F8A;  /* sammenligning og pointe på tværs */
+  --virke-papirhvid: #F6F5F0;   /* læseflade */
+  --virke-moerk-graagroen: #58695F; /* sekundær tekst */
+  --virke-solgul: #FFCE36;      /* kun spørgsmålet om den nye mulighed, aldrig tekst på lys bund */
+  --virke-kobber: #A16E4B;      /* kun buen og mødepunktet i logo og banefigur */
+
+  /* Skrifter */
+  --virke-font-overskrift: 'P052', Georgia, serif;
+  --virke-font-broed: 'Source Sans 3', 'Source Sans Pro', Arial, sans-serif;
+
+  /* Typografi på web (desktop) */
+  --virke-titel: 64px;
+  --virke-afsnit: 44px;
+  --virke-mellemrubrik: 28px;   /* Source Sans fed */
+  --virke-broedtekst: 18px;
+  --virke-label: 13px;          /* fed versaler, letter-spacing .12em */
+  --virke-kilde: 14px;
+}

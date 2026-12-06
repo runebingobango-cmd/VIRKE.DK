@@ -28,7 +28,6 @@ if(reduced.matches)stop();else start();
 const taskHero = document.querySelector('.task-hero');
 if (taskHero) {
   const slides = [...taskHero.querySelectorAll('.task-question')];
-  const photos = taskHero.querySelectorAll('.task-photo');
   const controls = taskHero.querySelector('.task-controls');
   const [prev, next, play] = controls.querySelectorAll('button');
   const status = controls.querySelector('span');
@@ -37,10 +36,8 @@ if (taskHero) {
   let timer;
   function step(offset) {
     slides[active].hidden = true;
-    photos[active].dataset.active = 'false';
     active = (active + offset + slides.length) % slides.length;
     slides[active].hidden = false;
-    photos[active].dataset.active = 'true';
     status.textContent = (active + 1) + ' / ' + slides.length;
   }
   function pause() {
