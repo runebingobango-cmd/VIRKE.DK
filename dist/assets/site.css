@@ -60,6 +60,16 @@ h3{font:700 clamp(1.35rem,2.4vw,var(--virke-mellemrubrik))/1.18 var(--virke-font
 .subhero .orbit{position:static;display:block;margin:2rem -8% -4% auto;width:32%}
 .area .area-icon{display:block;width:52px;height:52px;margin:0 0 1.35rem;object-fit:contain}
 .profiles{display:block}.profile{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:5%;align-items:start}.profile figure{margin:0}.profile .credit{font-size:var(--virke-kilde);margin-top:.5rem}
-.related{grid-template-columns:1fr}.voices{background:var(--ink)}
+.voices{background:var(--ink)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 @media(max-width:680px){.task-inner{padding-right:6vw;padding-bottom:7rem}.task-hero .orbit{width:36%;bottom:-6%;right:-6%}.profile{grid-template-columns:1fr;gap:1.5rem}}
+
+.task-photo,.task-hero::after{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.task-photo{background-position:center;background-size:cover;opacity:0}
+.task-photo[data-active="true"]{opacity:1}
+.task-hero::after{content:"";background:linear-gradient(95deg,#173f35ed,#173f35bb 54%,#173f3555)}
+.quote-slide>.quote-photo{position:absolute;inset:-8px;width:calc(100% + 16px);height:calc(100% + 16px);max-width:none;object-fit:cover;z-index:-2;filter:blur(4px);pointer-events:none}
+.quote-slide::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(100deg,#0f3029d9,#0f3029bd 60%,#0f30298c)}
+.intent{background:linear-gradient(90deg,#0b2520f5,#0b2520c2),url('/assets/organisation-hverdag.webp') center/cover}
+.subhero .orbit{position:absolute;right:-2%;bottom:2rem;width:16%;margin:0}
+@media(max-width:680px){.task-hero::after{background:#173f35cc}}
