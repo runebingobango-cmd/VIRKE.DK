@@ -61,7 +61,7 @@ h3{font:700 clamp(1.35rem,2.4vw,var(--virke-mellemrubrik))/1.18 var(--virke-font
 .profiles{display:block}.profile{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:5%;align-items:start}.profile figure{margin:0}.profile .credit{font-size:var(--virke-kilde);margin-top:.5rem}
 .voices{background:var(--ink)}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}
-@media(max-width:680px){.task-inner{padding-right:6vw;padding-bottom:7rem}.task-hero .orbit{width:36%;bottom:-6%;right:-6%}.profile{grid-template-columns:1fr;gap:1.5rem}}
+@media(max-width:680px){.task-inner{padding-right:6vw;padding-bottom:7rem}.profile{grid-template-columns:1fr;gap:1.5rem}}
 
 .task-photo,.task-hero::after{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .task-photo{background-position:center;background-size:cover;opacity:0}
@@ -90,3 +90,5 @@ main [id]{scroll-margin-top:7rem}.sr-only{position:absolute;width:1px;height:1px
 @media (min-width: 721px) {
   .contact-grid, .footer-grid { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
 }
+
+.task-hero > .orbit { width: clamp(5rem, 14vw, 14rem); right: -1rem; bottom: -.75rem; }
