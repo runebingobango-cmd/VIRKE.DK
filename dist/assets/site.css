@@ -92,3 +92,18 @@ main [id]{scroll-margin-top:7rem}.sr-only{position:absolute;width:1px;height:1px
 }
 
 .task-hero > .orbit { width: clamp(5rem, 14vw, 14rem); right: -1rem; bottom: -.75rem; }
+
+.contact h2 { font-size: clamp(2.75rem, 5vw, 5.5rem); line-height: 1.08; }
+.footer { background: var(--paper); color: var(--ink); padding-block: 1.6rem; }
+.footer .brand-logo { width: 7.5rem; }
+.footer-inner p, .footer-inner nav { font-size: 1rem; }
+.footer-inner nav a { text-decoration: none; }
+.footer-inner nav a:hover, .footer-inner nav a:focus-visible { text-decoration: underline; }
+@media (min-width: 721px) {
+  .contact-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; }
+  .footer-inner { display: grid; grid-template-columns: auto 1fr auto; align-items: center; }
+  .footer-inner p { text-align: center; }
+}
+@media (max-width: 720px) {
+  .footer-inner { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+}
