@@ -55,7 +55,7 @@ body{font-family:var(--virke-font-broed);font-size:var(--virke-broedtekst)}
 .eyebrow{font:700 var(--virke-label)/1.4 var(--virke-font-broed);letter-spacing:.12em;text-transform:uppercase}
 h1,.subhero h1,.task-hero h1{font-size:clamp(2.6rem,6vw,var(--virke-titel))}
 h2{font-size:clamp(2rem,4vw,var(--virke-afsnit))}
-h3{font:700 clamp(1.35rem,2.4vw,var(--virke-mellemrubrik))/1.18 var(--virke-font-broed)}
+h3, .subsection-title{font:700 clamp(1.35rem,2.4vw,var(--virke-mellemrubrik))/1.18 var(--virke-font-broed)}
 .task-hero,.subhero{position:relative;overflow:hidden}
 .orbit{position:absolute;right:-5%;bottom:-8%;width:32%;pointer-events:none}
 .task-inner{position:relative;padding-right:32%}
@@ -107,3 +107,5 @@ main [id]{scroll-margin-top:7rem}.sr-only{position:absolute;width:1px;height:1px
 @media (max-width: 720px) {
   .footer-inner { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
 }
+
+.subsection-title { margin: 0 0 1.25rem; }
